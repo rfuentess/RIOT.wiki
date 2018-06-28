@@ -26,11 +26,5 @@ This is my testbed for RIOT OS  (Mostly dtls related stuff for now).
 
 | Branches              | PRs                                                   | Description  |
 | -------------         |:-------------:                                        | -----|
-| Module_DTLS_**        | ---                                                   | Testing branches before merging to the PR       | 
-| Temporal_module_dtls  | --- | --- |
-| TinyDTLS-Upgrades02c  | [PR #6430](https://github.com/RIOT-OS/RIOT/pull/643)  | Rejected PR. To delete 
-| TinyDTLS-Upgrades03*  | ---                                                   | Legacy, to delete.
-| doxygen_fixes         |  ---                                                  | merged, to delete.  
-| nanocoap_fix          |  ---                                                  | merged, to delete.  
 
 
