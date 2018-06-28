@@ -1,22 +1,36 @@
-Welcome to the RIOT wiki!
+Welcome to the (rfuentess') RIOT wiki!
 
 
 This is my testbed for RIOT OS  (Mostly dtls related stuff for now). 
 
 # Branches status
 
-**Module_DTLS** : [PR 7177](https://github.com/RIOT-OS/RIOT/pull/7177) to RIOT-s fork (GDTLS) This is currently rejected.
-**Module_DTLS*** : Testing branches before merging to the PR (To delete once the PR is closed)
 
-**Temporal_module_dtls*** : To delete 
+# Current PRs
 
-**Thesis_Tests**: To preserve, this is the commit used for my PhD Thesis 
+| Branches                  | PRs                                                   | Description  |
+| -------------             |:-------------:                                        | -----|
+| dtls_upgrade              | [PR #7615](https://github.com/RIOT-OS/RIOT/pull/7615) | Improving of tinyDTLS and example |
+| fix/ftdi/usb_hardware_add | [PR #8442](https://github.com/RIOT-OS/RIOT/pull/8442) | Improving /fdi/usb with ftdi_location |
 
-**TinyDTLS-Upgrades02c**: This was used for the (closed) [PR 6430](https://github.com/RIOT-OS/RIOT/pull/6430) https://github.com/RIOT-OS/RIOT/pull/6430 
+## Legacy branches
 
-**TinyDTLS-Upgrades03**: This was used for improving the work in the PR 6430, eventually merged for Module_DTLS
-
-**doxygen_fixes**: To delete, used for a PR
-**nanocoap_fix**: To delete, used for a PR
-**ota_updates_dtls_beta_1**: To Preserve. This is never going to be a PR. It-s a ad-hoc adaptation of the PR 7177 (GDTLS) and the OTA module (Still in PR).
+| Branches                | PRs                                                   | Description  |
+| -------------           |:-------------:                                        | -----|
+| Module_DTLS             | [PR #7177](https://github.com/RIOT-OS/RIOT/pull/7177) | (Rejected) GDTLS module. Legacy branch for now |
+| Thesis_Tests            | --                                                    | To preserve, this is the commit used for my PhD Thesis 
+| ota_updates_dtls_beta_1 | --                                                    | To Preserve. This is never going to be a PR. It's an ad-hoc adaptation of the PR 7177 (GDTLS) and the OTA module (Still in PR) |
  
+
+## Branches to be deleted
+
+| Branches              | PRs                                                   | Description  |
+| -------------         |:-------------:                                        | -----|
+| Module_DTLS_**        | ---                                                   | Testing branches before merging to the PR       | 
+| Temporal_module_dtls  | --- | --- |
+| TinyDTLS-Upgrades02c  | [PR #6430](https://github.com/RIOT-OS/RIOT/pull/643)  | Rejected PR. To delete 
+| TinyDTLS-Upgrades03*  | ---                                                   | Legacy, to delete.
+| doxygen_fixes         |  ---                                                  | merged, to delete.  
+| nanocoap_fix          |  ---                                                  | merged, to delete.  
+
+
