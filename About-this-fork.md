@@ -7,7 +7,7 @@ This is my testbed for RIOT OS  (Mostly dtls related stuff for now).
 
 ## Names
 
-Actually, this a memo is for myself for avoiding my typical chaos with branches names 
+Actually, this a memo for myself for avoiding my typical chaos with branches names 
 
 - beta/* - A branch that will not necessary to be a PR. Not warning before deleting or rebasing. 
 - fix/*  - [deprecated] A branch that will be a PR fixing something minor. 
@@ -19,7 +19,6 @@ Actually, this a memo is for myself for avoiding my typical chaos with branches 
 
 | Branches                  | PRs                                                   | Description  |
 | -------------             |:-------------:                                        | -----|
-| dtls_upgrade              | [PR #7615](https://github.com/RIOT-OS/RIOT/pull/7615) | Improving tinyDTLS and its example |
 | fix/ftdi/usb_hardware_add | [PR #8442](https://github.com/RIOT-OS/RIOT/pull/8442) | Improving /fdi/usb with ftdi_location |
 | module/tlsman             | [PR #9066](https://github.com/RIOT-OS/RIOT/pull/9066) | TLSMAN |
 | module/tlsman-poc-async   | [PR #9446](https://github.com/RIOT-OS/RIOT/pull/9446) | TLSMAN + Sock_async |
